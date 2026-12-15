@@ -1,0 +1,1 @@
+{"name":"blood-moon-smp-boy","private":true,"type":"module","scripts":{"start":"node --env-file-if-exists=.env server.js","check":"node --check server.js && node --check public/app.js"},"dependencies":{"discord.js":"^14.19.3","express":"^5.1.0","express-session":"^1.18.1"}}
